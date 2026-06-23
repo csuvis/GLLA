@@ -1,0 +1,681 @@
+{
+  "nodes": [
+    {
+      "type": "Yingcai Wu",
+      "address": [
+        "State Key Lab of CAD&CG",
+        "Zhejiang University"
+      ],
+      "id": "0",
+      "color": "#696969"
+    },
+    {
+      "type": "Matthew Kay",
+      "address": [
+        "Northwestern University"
+      ],
+      "id": "1",
+      "color": "rgb(171, 46, 255)"
+    },
+    {
+      "type": "Benjamin Bach",
+      "address": [
+        "Inria and the University of Edinburgh",
+        "The University of Edinburgh",
+        "Inria (FR) and the University of Edinburgh (UK)",
+        "University of Edinburgh"
+      ],
+      "id": "2",
+      "color": "#696969"
+    },
+    {
+      "type": "Nils Gehlenborg",
+      "address": [
+        "Harvard Medical School"
+      ],
+      "id": "3",
+      "color": "#696969"
+    },
+    {
+      "type": "Tobias Isenberg",
+      "address": [
+        "CNRS",
+        "LISN",
+        "Universit Paris-Saclay"
+      ],
+      "id": "4",
+      "color": "red"
+    },
+    {
+      "type": "Zhicheng Liu",
+      "address": [
+        "University of Maryland"
+      ],
+      "id": "5",
+      "color": "#696969"
+    },
+    {
+      "type": "Huamin Qu",
+      "address": [
+        "Hong Kong University of Science and Technology"
+      ],
+      "id": "6",
+      "color": "#696969"
+    },
+    {
+      "type": "Barbora Kozlíková",
+      "address": [
+        "Masaryk University",
+        "Visitlab",
+        "Department of Visual Computing"
+      ],
+      "id": "7",
+      "color": "#696969"
+    },
+    {
+      "type": "Niklas Elmqvist",
+      "address": [
+        "Aarhus University",
+        "Aarhus University in Aarhus"
+      ],
+      "id": "8",
+      "color": "#696969"
+    },
+    {
+      "type": "Xinhuan Shu",
+      "address": [
+        "School of Computing",
+        "Newcastle University"
+      ],
+      "id": "9",
+      "color": "#696969"
+    },
+    {
+      "type": "Han-Wei Shen",
+      "address": [
+        "The Ohio State University",
+        "Ohio Sate University"
+      ],
+      "id": "10",
+      "color": "#696969"
+    },
+    {
+      "type": "Arran Zeyu Wang",
+      "address": [
+        "University of North Carolina at Chapel Hill",
+        "University of North Carolina",
+        "University of North Carolina at Chapel Hill (UNC)"
+      ],
+      "id": "11",
+      "color": "#696969"
+    },
+    {
+      "type": "Bei Wang",
+      "address": [
+        "University of Utah"
+      ],
+      "id": "12",
+      "color": "rgb(255, 152, 34)"
+    },
+    {
+      "type": "Petra Isenberg",
+      "address": [
+        "CNRS",
+        "Universit Paris-Saclay"
+      ],
+      "id": "13",
+      "color": "red"
+    },
+    {
+      "type": "Cindy Xiong Bearfield",
+      "address": [
+        "Georgia Tech.",
+        "Georgia Institute of Technology"
+      ],
+      "id": "14",
+      "color": "#696969"
+    },
+    {
+      "type": "Lace Padilla",
+      "address": [
+        "Northeastern University"
+      ],
+      "id": "15",
+      "color": "#696969"
+    },
+    {
+      "type": "Alex Kale",
+      "address": [
+        "University of Chicago"
+      ],
+      "id": "16",
+      "color": "#696969"
+    },
+    {
+      "type": "Derya Akbaba",
+      "address": [
+        "Linköping University",
+        "Linköping University (SE)"
+      ],
+      "id": "17",
+      "color": "#696969"
+    },
+    {
+      "type": "Joshua A. Levine",
+      "address": [
+        "University of Arizona"
+      ],
+      "id": "18",
+      "color": "#696969"
+    },
+    {
+      "type": "Julien Tierny",
+      "address": [
+        "CNRS",
+        "Sorbonne University"
+      ],
+      "id": "19",
+      "color": "red"
+    },
+    {
+      "type": "Hanqi Guo",
+      "address": [
+        "The Ohio State University"
+      ],
+      "id": "20",
+      "color": "#696969"
+    },
+    {
+      "type": "Huichen Will Wang",
+      "address": [
+        "University of Washington"
+      ],
+      "id": "21",
+      "color": "blue"
+    },
+    {
+      "type": "Hanspeter Pfister",
+      "address": [
+        "John A. Paulson School of Engineering and Applied Sciences",
+        "Harvard University",
+        "University of Washington"
+      ],
+      "id": "22",
+      "color": "blue"
+    },
+    {
+      "type": "Charles Perin",
+      "address": [
+        "University of Victoria"
+      ],
+      "id": "23",
+      "color": "#696969"
+    },
+    {
+      "type": "Paul Rosen",
+      "address": [
+        "University of Utah"
+      ],
+      "id": "24",
+      "color": "rgb(255, 152, 34)"
+    },
+    {
+      "type": "Alexander Lex",
+      "address": [
+        "University of Utah"
+      ],
+      "id": "25",
+      "color": "rgb(255, 152, 34)"
+    },
+    {
+      "type": "Fanny Chevalier",
+      "address": [
+        "Departments of Computer Science and Statistical Sciences",
+        "University of Toronto"
+      ],
+      "id": "26",
+      "color": "#696969"
+    },
+    {
+      "type": "David Gotz",
+      "address": [
+        "University of North Carolina at Chapel Hill",
+        "University of North Carolina at Chapel Hill (UNC)"
+      ],
+      "id": "27",
+      "color": "#696969"
+    },
+    {
+      "type": "David Borland",
+      "address": [
+        "RENCI at the University of North Carolina at Chapel Hill",
+        "RENCI at UNC"
+      ],
+      "id": "28",
+      "color": "#696969"
+    },
+    {
+      "type": "Danielle Albers Szafir",
+      "address": [
+        "University of North Carolina at Chapel Hill",
+        "University of North Carolina"
+      ],
+      "id": "29",
+      "color": "#696969"
+    },
+    {
+      "type": "Ghulam Jilani Quadri",
+      "address": [
+        "University of Oklahoma",
+        "University of Oklahoma and University of North Carolina"
+      ],
+      "id": "30",
+      "color": "#696969"
+    },
+    {
+      "type": "Wei Zeng",
+      "address": [
+        "Hong Kong University of Science and Technology",
+        "Hong Kong University of Science and Technology (Guangzhou)"
+      ],
+      "id": "31",
+      "color": "#696969"
+    },
+    {
+      "type": "Xingchen Zeng",
+      "address": [
+        "Hong Kong University of Science and Technology (Guangzhou)"
+      ],
+      "id": "32",
+      "color": "#696969"
+    },
+    {
+      "type": "Yilin Ye",
+      "address": [
+        "Hong Kong University of Science and Technology",
+        "Hong Kong University of Science and Technology (Guangzhou)"
+      ],
+      "id": "33",
+      "color": "#696969"
+    },
+    {
+      "type": "Claudio Silva",
+      "address": [
+        "New York University",
+        "New York University (NYU) and Northrop Grumman Corporation (NGC)",
+        "Northwestern University"
+      ],
+      "id": "34",
+      "color": "rgb(171, 46, 255)"
+    },
+    {
+      "type": "Xiao Xie",
+      "address": [
+        "Department of Sports Science"
+      ],
+      "id": "35",
+      "color": "#696969"
+    },
+    {
+      "type": "Hui Zhang",
+      "address": [
+        "Department of Sports Science",
+        "CNRS"
+      ],
+      "id": "36",
+      "color": "red"
+    },
+    {
+      "type": "Fumeng Yang",
+      "address": [
+        "Northwestern University"
+      ],
+      "id": "37",
+      "color": "rgb(171, 46, 255)"
+    },
+    {
+      "type": "Remco Chang",
+      "address": [
+        "Tufts University"
+      ],
+      "id": "38",
+      "color": "#696969"
+    },
+    {
+      "type": "Quan Li",
+      "address": [
+        "School of Information Science and Technology"
+      ],
+      "id": "39",
+      "color": "#696969"
+    },
+    {
+      "type": "Peter W. S. Butcher",
+      "address": [
+        "Bangor University",
+        "School of Computer Science and Engineering"
+      ],
+      "id": "40",
+      "color": "#696969"
+    },
+    {
+      "type": "Panagiotis D. Ritsos",
+      "address": [
+        "CNRS",
+        "Bangor University",
+        "School of Computer Science and Engineering"
+      ],
+      "id": "41",
+      "color": "red"
+    },
+    {
+      "type": "Anastasia Bezerianos",
+      "address": [
+        "CNRS",
+        "Universit Paris-Saclay"
+      ],
+      "id": "42",
+      "color": "red"
+    },
+    {
+      "type": "Chris Bryan",
+      "address": [
+        "Arizona State University",
+        "CNRS"
+      ],
+      "id": "43",
+      "color": "red"
+    },
+    {
+      "type": "Marc Streit",
+      "address": [
+        "Johannes Kepler University"
+      ],
+      "id": "44",
+      "color": "#696969"
+    },
+    {
+      "type": "Andrew McNutt",
+      "address": [
+        "University of Washington",
+        "Universities of Washington and Utah"
+      ],
+      "id": "45",
+      "color": "blue"
+    },
+    {
+      "type": "Kwan-Liu Ma",
+      "address": [
+        "University of California"
+      ],
+      "id": "46",
+      "color": "#696969"
+    },
+    {
+      "type": "Dongyu Liu",
+      "address": [
+        "University of California"
+      ],
+      "id": "47",
+      "color": "#696969"
+    },
+    {
+      "type": "Astrid van den Brandt",
+      "address": [
+        "Eindhoven University of Technology",
+        "Eindhoven University of Technology and Harvard Medical School"
+      ],
+      "id": "48",
+      "color": "#696969"
+    },
+    {
+      "type": "Jeffrey Heer",
+      "address": [
+        "University of Washington"
+      ],
+      "id": "49",
+      "color": "blue"
+    },
+    {
+      "type": "Huyen N. Nguyen",
+      "address": [
+        "Harvard Medical School"
+      ],
+      "id": "50",
+      "color": "#696969"
+    },
+    {
+      "type": "Eduard Gröller",
+      "address": [
+        "TU Wien and VRVis",
+        "TU Wien"
+      ],
+      "id": "51",
+      "color": "#696969"
+    },
+    {
+      "type": "Sara Di Bartolomeo",
+      "address": [
+        "Northeastern University",
+        "University of Konstanz and TU Wien"
+      ],
+      "id": "52",
+      "color": "#696969"
+    },
+    {
+      "type": "Uta Hinrichs",
+      "address": [
+        "The University of Edinburgh",
+        "University of Edinburgh"
+      ],
+      "id": "53",
+      "color": "#696969"
+    },
+    {
+      "type": "Leilani Battle",
+      "address": [
+        "University of Washington"
+      ],
+      "id": "54",
+      "color": "blue"
+    }
+  ],
+  "links": [
+    {
+      "source": 47,
+      "target": 46
+    },
+    {
+      "source": 48,
+      "target": 50
+    },
+    {
+      "source": 48,
+      "target": 3
+    },
+    {
+      "source": 50,
+      "target": 3
+    },
+    {
+      "source": 54,
+      "target": 5
+    },
+    {
+      "source": 3,
+      "target": 22
+    },
+    {
+      "source": 16,
+      "target": 1
+    },
+    {
+      "source": 33,
+      "target": 32
+    },
+    {
+      "source": 33,
+      "target": 31
+    },
+    {
+      "source": 32,
+      "target": 31
+    },
+    {
+      "source": 11,
+      "target": 30
+    },
+    {
+      "source": 11,
+      "target": 29
+    },
+    {
+      "source": 30,
+      "target": 29
+    },
+    {
+      "source": 11,
+      "target": 28
+    },
+    {
+      "source": 11,
+      "target": 27
+    },
+    {
+      "source": 28,
+      "target": 27
+    },
+    {
+      "source": 21,
+      "target": 14
+    },
+    {
+      "source": 37,
+      "target": 1
+    },
+    {
+      "source": 30,
+      "target": 24
+    },
+    {
+      "source": 29,
+      "target": 24
+    },
+    {
+      "source": 20,
+      "target": 10
+    },
+    {
+      "source": 19,
+      "target": 18
+    },
+    {
+      "source": 53,
+      "target": 2
+    },
+    {
+      "source": 21,
+      "target": 54
+    },
+    {
+      "source": 21,
+      "target": 49
+    },
+    {
+      "source": 54,
+      "target": 49
+    },
+    {
+      "source": 8,
+      "target": 51
+    },
+    {
+      "source": 8,
+      "target": 44
+    },
+    {
+      "source": 51,
+      "target": 44
+    },
+    {
+      "source": 15,
+      "target": 43
+    },
+    {
+      "source": 16,
+      "target": 45
+    },
+    {
+      "source": 12,
+      "target": 20
+    },
+    {
+      "source": 42,
+      "target": 13
+    },
+    {
+      "source": 17,
+      "target": 2
+    },
+    {
+      "source": 9,
+      "target": 0
+    },
+    {
+      "source": 4,
+      "target": 7
+    },
+    {
+      "source": 41,
+      "target": 40
+    },
+    {
+      "source": 13,
+      "target": 4
+    },
+    {
+      "source": 45,
+      "target": 49
+    },
+    {
+      "source": 9,
+      "target": 2
+    },
+    {
+      "source": 9,
+      "target": 53
+    },
+    {
+      "source": 40,
+      "target": 8
+    },
+    {
+      "source": 41,
+      "target": 8
+    },
+    {
+      "source": 35,
+      "target": 36
+    },
+    {
+      "source": 35,
+      "target": 0
+    },
+    {
+      "source": 36,
+      "target": 0
+    },
+    {
+      "source": 9,
+      "target": 26
+    },
+    {
+      "source": 26,
+      "target": 2
+    },
+    {
+      "source": 25,
+      "target": 44
+    }
+  ]
+}

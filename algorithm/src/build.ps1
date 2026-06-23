@@ -1,0 +1,1 @@
+emcc --no-entry -o../controller/forceWasm.mjs -s ENVIRONMENT='web' -s SINGLE_FILE=1 -s EXPORT_NAME='createModule' -s ALLOW_MEMORY_GROWTH=1 -s USE_ES6_IMPORT_META=1 -s  -O3 -s "EXPORTED_FUNCTIONS=['_malloc','_free']" -sINITIAL_MEMORY=3gb -sTOTAL_STACK=134217728 -sSTACK_SIZE=20971520 -sASSERTIONS -sNO_DISABLE_EXCEPTION_CATCHING ./graph.cpp ./shortPath.cpp ./randomkit.cpp

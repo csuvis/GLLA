@@ -1,0 +1,68 @@
+.cover-container {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #e8e7ee;
+  /* color: #414141; */
+  padding: 20px 40px;
+  box-sizing: border-box;
+}
+
+.sign-up-btn:hover {
+  background-color: #4b52d4;
+}
+
+.cover-content {
+  text-align: center;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+.cover-title h1 {
+  font-family: "Arial", "Microsoft YaHei", sans-serif;
+  /* font-weight: bold; */
+  font-style: italic;
+  font-size: 120px;
+  /* font-weight: 500; */
+  margin-bottom: 40px;
+  line-height: 1.1;
+  letter-spacing: -2px;
+}
+
+.highlight {
+  color: #030204;
+}
+
+.cover-title p {
+  font-size: 1rem;
+  color: #838288;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.cover-buttons {
+  /* display: flex; */
+  justify-content: center;
+  /* gap: 20px; */
+}
+
+.main-btn {
+  background-color: #6a9fed;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.main-btn:hover {
+  background-color: #4b52d4;
+}
+
+.github-btn {
+  color: #fff;
+  border: 1px solid #646cff;
+  background-color: transparent;
+  transition: all 0.3s ease;
+}
+
+.github-btn:hover {
+  color: #0b0d12;
+  background-color: #646cff;
+}

@@ -1,0 +1,20 @@
+{
+  "AllDatasets": [
+    "mesh3e1",
+    "oscil_dcop_06",
+    "dwt_1005",
+    "eris1176",
+    "netscience",
+    "price_1000",
+    "bcspwr06",
+    "USpowerGrid",
+    "clusterHiera",
+    "bfwa782",
+    "block_2000",
+    "Use Case 1",
+    "Use Case 2",
+    "Use Case 3",
+    "Use Case 4"
+  ],
+  "DatasetsWithXY": []
+}

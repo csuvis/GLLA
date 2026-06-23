@@ -1,0 +1,432 @@
+{
+  "nodes": [
+    {
+      "id": "0",
+      "type": "BorrowRecord",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "1",
+      "type": "Create",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "2",
+      "type": "Check",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "3",
+      "type": "Record",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "4",
+      "type": "BorrowDate",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "5",
+      "type": "DueDate",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "6",
+      "type": "EmployeeID",
+      "address": [],
+      "color": "red"
+    },
+    {
+      "id": "7",
+      "type": "ReturnDate",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "8",
+      "type": "Department",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "9",
+      "type": "BorrowerID",
+      "address": [],
+      "color": "red"
+    },
+    {
+      "id": "10",
+      "type": "Status",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "11",
+      "type": "BorrowRecordID",
+      "address": [],
+      "color": "red"
+    },
+    {
+      "id": "12",
+      "type": "ISBN",
+      "address": [],
+      "color": "red"
+    },
+    {
+      "id": "13",
+      "type": "Edition",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "14",
+      "type": "Borrower",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "15",
+      "type": "BorrowerID",
+      "address": [],
+      "color": "red"
+    },
+    {
+      "id": "16",
+      "type": "RegistYear",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "17",
+      "type": "Name",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "18",
+      "type": "Phone",
+      "address": [],
+      "color": "red"
+    },
+    {
+      "id": "19",
+      "type": "Email",
+      "address": [],
+      "color": "red"
+    },
+    {
+      "id": "20",
+      "type": "Sex",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "21",
+      "type": "Address",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "22",
+      "type": "BorrowLimit",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "23",
+      "type": "Book",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "24",
+      "type": "Edition",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "25",
+      "type": "Status",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "26",
+      "type": "ISBN",
+      "address": [],
+      "color": "red"
+    },
+    {
+      "id": "27",
+      "type": "Category",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "28",
+      "type": "Language",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "29",
+      "type": "PageCount",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "30",
+      "type": "PubYear",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "31",
+      "type": "Publisher",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "32",
+      "type": "Authors",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "33",
+      "type": "Title",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "34",
+      "type": "Librarian",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "35",
+      "type": "EmployeeID",
+      "address": [],
+      "color": "red"
+    },
+    {
+      "id": "36",
+      "type": "Email",
+      "address": [],
+      "color": "red"
+    },
+    {
+      "id": "37",
+      "type": "Phone",
+      "address": [],
+      "color": "red"
+    },
+    {
+      "id": "38",
+      "type": "AccessLevel",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "39",
+      "type": "HireDate",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "40",
+      "type": "Position",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "41",
+      "type": "Name",
+      "address": [],
+      "color": "#696969"
+    },
+    {
+      "id": "42",
+      "type": "Department",
+      "address": [],
+      "color": "#696969"
+    }
+  ],
+  "links": [
+    {
+      "source": 0,
+      "target": 1
+    },
+    {
+      "source": 0,
+      "target": 2
+    },
+    {
+      "source": 0,
+      "target": 3
+    },
+    {
+      "source": 0,
+      "target": 4
+    },
+    {
+      "source": 0,
+      "target": 5
+    },
+    {
+      "source": 0,
+      "target": 6
+    },
+    {
+      "source": 0,
+      "target": 7
+    },
+    {
+      "source": 0,
+      "target": 8
+    },
+    {
+      "source": 0,
+      "target": 9
+    },
+    {
+      "source": 0,
+      "target": 10
+    },
+    {
+      "source": 0,
+      "target": 11
+    },
+    {
+      "source": 0,
+      "target": 12
+    },
+    {
+      "source": 0,
+      "target": 13
+    },
+    {
+      "source": 1,
+      "target": 14
+    },
+    {
+      "source": 14,
+      "target": 15
+    },
+    {
+      "source": 14,
+      "target": 16
+    },
+    {
+      "source": 14,
+      "target": 17
+    },
+    {
+      "source": 14,
+      "target": 18
+    },
+    {
+      "source": 14,
+      "target": 19
+    },
+    {
+      "source": 14,
+      "target": 20
+    },
+    {
+      "source": 14,
+      "target": 21
+    },
+    {
+      "source": 14,
+      "target": 22
+    },
+    {
+      "source": 3,
+      "target": 23
+    },
+    {
+      "source": 23,
+      "target": 24
+    },
+    {
+      "source": 23,
+      "target": 25
+    },
+    {
+      "source": 23,
+      "target": 26
+    },
+    {
+      "source": 23,
+      "target": 27
+    },
+    {
+      "source": 23,
+      "target": 28
+    },
+    {
+      "source": 23,
+      "target": 29
+    },
+    {
+      "source": 23,
+      "target": 30
+    },
+    {
+      "source": 23,
+      "target": 31
+    },
+    {
+      "source": 23,
+      "target": 32
+    },
+    {
+      "source": 23,
+      "target": 33
+    },
+    {
+      "source": 2,
+      "target": 34
+    },
+    {
+      "source": 34,
+      "target": 35
+    },
+    {
+      "source": 34,
+      "target": 36
+    },
+    {
+      "source": 34,
+      "target": 37
+    },
+    {
+      "source": 34,
+      "target": 38
+    },
+    {
+      "source": 34,
+      "target": 39
+    },
+    {
+      "source": 34,
+      "target": 40
+    },
+    {
+      "source": 34,
+      "target": 41
+    },
+    {
+      "source": 34,
+      "target": 42
+    }
+  ]
+}

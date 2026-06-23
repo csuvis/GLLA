@@ -1,0 +1,125 @@
+
+.graph-box {
+  width: 100%;
+  height: 100%;
+  padding: 0px;
+  /* border-radius: 16px; */
+  background-color: #ffffff;
+  /* border: 6px solid #d9d9d9; */
+  /* box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); */
+  display: flex;
+  overflow: hidden;
+  position: relative;
+}
+
+svg {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+}
+
+g.lasso path {
+  fill: rgba(211, 211, 211, 0.5);
+  stroke: black;
+  stroke-width: 2px;
+}
+
+g.lasso circle.origin {
+  r: 10px;
+  fill: black;
+}
+
+.svg-node {
+  /* fill: #42d4f4; */
+  /* stroke: rgb(156, 155, 155);
+  stroke-width: 1px;
+  transition: fill 0.3s, stroke 0.3s; */
+}
+
+.svg-node:hover {
+  /* fill: red; */
+  stroke-width: 2px;
+  stroke: rgb(255, 0, 55);
+}
+
+.svg-node.not_possible {
+  fill: gray;
+}
+
+.svg-node.possible {
+  fill: red;
+  stroke-width: 0.25px;
+  transition: fill 0.5s, stroke 0.5s;
+}
+
+.svg-node.selected {
+  fill: red;
+}
+
+
+
+.graph-info-container {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 8px 12px;
+  border-radius: 4px;
+  z-index: 1000;
+}
+
+.graph-info-statistic {
+  margin: 0;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.info-panel {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 8px 12px;
+  border-radius: 4px;
+  z-index: 1000;
+}
+
+.lasso-popup {
+  transition: top 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    left 0.3s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+.legend-color {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid #aaa;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+.legend-color2 {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 0%;
+  border: 1px solid #aaa;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+.legend-color3 {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 0%;
+  border: 1px solid #aaa;
+  vertical-align: middle;
+  margin-right: 10px;
+  transform: rotate(45deg);
+}
