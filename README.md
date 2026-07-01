@@ -69,3 +69,7 @@ cd system
 npm run build
 npm run preview
 ```
+
+## Reference Paper
+
+- Genghuai Bai, Songjie Yi, Zhongtian Li, Aiwen Sun, Jiang Zhang, Jiang Long, Fangfang Zhou, and Ying Zhao*. GLLA: A Unified Force-Directed Graph Layout Framework Supporting Local Adjustments. Accepted by *IEEE Transactions on Visualization and Computer Graphics*, DOI: 10.1109/TVCG.2026.3706503.
